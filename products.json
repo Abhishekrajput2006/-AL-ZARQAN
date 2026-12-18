@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1,
+    "name": "ZUZU Signature",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.43.15.webp",
+    "category": "Signature Series",
+    "price": 2499,
+    "description": "ZUZU Signature \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 2,
+    "name": "Treasure Gold",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.43.16.webp",
+    "category": "Luxury Series",
+    "price": 3299,
+    "description": "Treasure Gold \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 3,
+    "name": "XXL Premium",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.43.16 (1).webp",
+    "category": "Statement Collection",
+    "price": 3999,
+    "description": "XXL Premium \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 4,
+    "name": "Ice Boom",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.43.17 (2).webp",
+    "category": "Ice Series",
+    "price": 2799,
+    "description": "Ice Boom \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 5,
+    "name": "Persian Classic",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.43.17.webp",
+    "category": "Classic Series",
+    "price": 2999,
+    "description": "Persian Classic \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 6,
+    "name": "Grave Smoker",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.43.18.webp",
+    "category": "Dark Edition",
+    "price": 3499,
+    "description": "Grave Smoker \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 7,
+    "name": "Baseball Edition",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.45.32 (1).webp",
+    "category": "Limited Design",
+    "price": 3199,
+    "description": "Baseball Edition \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 8,
+    "name": "Spider Hookah",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.45.32 (2).webp",
+    "category": "Signature Series",
+    "price": 3599,
+    "description": "Spider Hookah \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 9,
+    "name": "Neon Cyclone",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.45.32.webp",
+    "category": "Modern Series",
+    "price": 2899,
+    "description": "Neon Cyclone \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 10,
+    "name": "Octopus Art",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.45.33 (1).webp",
+    "category": "Art Collection",
+    "price": 3699,
+    "description": "Octopus Art \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 11,
+    "name": "Burj Khalifa",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.45.33.webp",
+    "category": "Premium Series",
+    "price": 4299,
+    "description": "Burj Khalifa \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 12,
+    "name": "Versace Edition",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.45.34 (1).webp",
+    "category": "Luxury Series",
+    "price": 4599,
+    "description": "Versace Edition \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 13,
+    "name": "Diamond Signature",
+    "image": "assets/WhatsApp Image 2026-12-18 at 10.45.34.webp",
+    "category": "Signature Series",
+    "price": 3899,
+    "description": "Diamond Signature \u2014 a distinctive FOGGIT design from our curated collection."
+  },
+  {
+    "id": 14,
+    "name": "Clay Hookah Bowl",
+    "image": "assets/foggit-a1.webp",
+    "category": "Clay Bowls",
+    "price": 399,
+    "description": "Classic five-hole clay bowl with a flared rim and sturdy stem."
+  },
+  {
+    "id": 15,
+    "name": "Carved Clay Chillum",
+    "image": "assets/foggit-a2.webp",
+    "category": "Clay Pipes",
+    "price": 299,
+    "description": "Hand-turned clay chillum with carved rings along the body."
+  },
+  {
+    "id": 16,
+    "name": "Engraved Silver Pipe",
+    "image": "assets/foggit-a3.webp",
+    "category": "Pipes",
+    "price": 1999,
+    "description": "Curved silver-finish pipe with an engraved bowl."
+  },
+  {
+    "id": 17,
+    "name": "Netted Clay Bowl",
+    "image": "assets/foggit-a4.webp",
+    "category": "Clay Bowls",
+    "price": 599,
+    "description": "Terracotta bowl wrapped in a woven net for grip and style."
+  },
+  {
+    "id": 18,
+    "name": "Steel Tongs",
+    "image": "assets/foggit-a5.webp",
+    "category": "Tongs",
+    "price": 249,
+    "description": "Polished steel tongs with scalloped grip ends."
+  },
+  {
+    "id": 19,
+    "name": "Silicone Grip Tong Set",
+    "image": "assets/foggit-a6.webp",
+    "category": "Tongs",
+    "price": 499,
+    "description": "Set of three steel tongs with heat-safe silicone tips."
+  },
+  {
+    "id": 20,
+    "name": "Golden Engraved Tongs",
+    "image": "assets/foggit-a7.webp",
+    "category": "Tongs",
+    "price": 699,
+    "description": "Gold-finish tongs with an engraved handle."
+  },
+  {
+    "id": 21,
+    "name": "Cocoyaya C25 Charcoal 1kg",
+    "image": "assets/foggit-a8.webp",
+    "category": "Charcoal",
+    "price": 449,
+    "description": "Coconut shell cube charcoal, 1 kg box."
+  },
+  {
+    "id": 22,
+    "name": "Quick Coal",
+    "image": "assets/foggit-a9.webp",
+    "category": "Charcoal",
+    "price": 149,
+    "description": "Quick-light round coal discs."
+  },
+  {
+    "id": 23,
+    "name": "Cube Charcoal",
+    "image": "assets/foggit-a10.webp",
+    "category": "Charcoal",
+    "price": 349,
+    "description": "Natural cube charcoal for long, even burn."
+  }
+]
